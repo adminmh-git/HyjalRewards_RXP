@@ -1,0 +1,28 @@
+## Interface: 16001
+## Title: |cffcc3333Quests|r - Quest Rewards for RestedXP (Horde, test)
+## Notes: RestedXP guides for quest chains with big rewards at level 55-60 (rare/epic items, bags), Horde. Menu: Quests > zone or dungeon > chain - reward. Every guide starts at the first quest giver. Hover a step line for the rewards and which classes they suit. Zones: Azshara, Blackmaw Hold, Blackrock Depths, Blackrock Spire, Blasted Lands, Burning Steppes, Dire Maul, Eastern Plaguelands, Mount Hyjal, Scholomance, Shaper's Terrace, Stratholme, Un'Goro Crater, Western Plaguelands. New in 0.8: menu Gold 60 = gold routes for level 60 (paying quests of Silithus, Azshara, Felwood + Winterspring, Eastern Plaguelands and the Mount Hyjal leftovers in walking order, expected gold on every turn-in). Local build, untested in game.
+## Author: adminmh-git
+## Version: 0.8.0
+## Dependencies: RXPGuides
+
+Init.lua
+Guides\Azshara.lua
+Guides\BlackmawHold.lua
+Guides\BlackrockDepths.lua
+Guides\BlackrockSpire.lua
+Guides\BlastedLands.lua
+Guides\BurningSteppes.lua
+Guides\DireMaul.lua
+Guides\EasternPlaguelands.lua
+Guides\MountHyjal.lua
+Guides\Scholomance.lua
+Guides\ShapersTerrace.lua
+Guides\Stratholme.lua
+Guides\UnGoroCrater.lua
+Guides\WesternPlaguelands.lua
+Guides\Gold_Silithus.lua
+Guides\Gold_Azshara.lua
+Guides\Gold_Winterspring.lua
+Guides\Gold_EasternPlaguelands.lua
+Guides\Gold_MountHyjal.lua
+Tooltips.lua
